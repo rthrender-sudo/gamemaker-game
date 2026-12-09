@@ -1,4 +1,9 @@
-keyboard_key_press(vk_right);
+if (keyboard_check(vk_right))
 {
 	x+=moveamount
 }
+if (keyboard_check(vk_left))
+{
+	x-=moveamount
+}
+y+=grav
