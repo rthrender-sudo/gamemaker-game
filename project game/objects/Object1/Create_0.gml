@@ -1,1 +1,4 @@
-moveamount = 2 
+object1 = undefined;
+moveamount = undefined;
+movement = 2
+	
